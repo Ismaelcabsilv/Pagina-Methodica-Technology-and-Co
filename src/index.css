@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Tus estilos custom debajo */
+body {
+  @apply bg-neutral-950 text-neutral-100 antialiased;
+}
